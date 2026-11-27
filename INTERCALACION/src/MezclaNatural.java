@@ -46,9 +46,7 @@ public class MezclaNatural {
         return inicio;
     }
 
-    private void mezclar(int[] datos,
-                         int inicio1,
-                         int fin1,
+    private void mezclar(int[] datos, int inicio1, int fin1,
                          int inicio2,
                          int fin2) {
 

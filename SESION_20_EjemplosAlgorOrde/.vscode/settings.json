@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "telemetry.feedback.enabled": false,
+    "telemetry.editStats.enabled": false,
+    "java.debug.settings.onBuildFailureProceed": true
+}

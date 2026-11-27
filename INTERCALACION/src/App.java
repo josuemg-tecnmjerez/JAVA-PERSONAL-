@@ -9,9 +9,10 @@ public class App {
 
     public static void main(String[] args) {
 
-        // Generar un vector de 10,000,00
+        // Generar un vector de 10,000,000
         aleatorioArray g = new aleatorioArray();
-        int[] desordenado = g.generarVector(10000000);
+        
+        int[] desordenado = {9,243,1236,2,8,9,4,2,6,7,8,9,8,76,654,3,23,456,7,8,94,1213};
     
 // Ordenamiento por intercalacion
 
@@ -111,16 +112,18 @@ public class App {
         
         int[] datos1 = desordenado.clone();
 
-        //System.out.println("Los valores del arreglo son" + Arrays.toString(datos1));
+        System.out.println("Los valores del arreglo son" + Arrays.toString(datos1));
 
 
 
         MezclaNatural MN = new MezclaNatural();
 
+
         long inicio1 = System.nanoTime();
 
+
         MN.ordenar(datos1);
-        //System.out.println(Arrays.toString(datos1));
+        System.out.println(Arrays.toString(datos1));
 
         long final1 = System.nanoTime();
 
@@ -131,6 +134,8 @@ public class App {
         System.out.println("Recorridos: " + MN.getRecorridos());
         System.out.println("Comparaciones: " + MN.getComparaciones());
         System.out.println("Intercambios: " + MN.getIntercambios());
+
+        //Mezcla N
         
 
         
