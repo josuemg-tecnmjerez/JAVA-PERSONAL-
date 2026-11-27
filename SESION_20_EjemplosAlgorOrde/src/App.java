@@ -153,7 +153,7 @@ class MetodosOrdenamiento {
 					numeros[j]= numeros[j-salto];
 					j= j-salto;
 					intercambios++;
-					
+
 				}
 				numeros[j]= aux;
 			}
@@ -175,7 +175,7 @@ class MetodosOrdenamiento {
 public class App {
 
     public static void main(String[] args) {
-        
+
         aleatorioArray g = new aleatorioArray();
         int[] datos = g.generarVector(1000000);
 
@@ -202,7 +202,7 @@ public class App {
         System.out.println();
 
         mo.ordenamiento4(datos4);
-        //System.out.println(Arrays.toString(datos4));       
+        System.out.println(Arrays.toString(datos4));
 
 
         mo.ordenamientoShellSort(datos5);
