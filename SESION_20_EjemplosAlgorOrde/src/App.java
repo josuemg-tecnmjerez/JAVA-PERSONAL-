@@ -177,7 +177,7 @@ public class App {
     public static void main(String[] args) {
         
         aleatorioArray g = new aleatorioArray();
-        int[] datos = g.generarVector(100000);
+        int[] datos = g.generarVector(1000000);
 
         int[] datos1 = datos.clone();
         int[] datos2 = datos.clone();
